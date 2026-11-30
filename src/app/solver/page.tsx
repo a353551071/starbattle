@@ -1,6 +1,7 @@
 'use client';
 
 import { useState } from 'react';
+import Link from 'next/link';
 import { StarBattleEngine } from '@/lib/engine';
 
 const REGION_COLORS = [
@@ -89,10 +90,10 @@ export default function SolverPage() {
           Interactive Tool
         </span>
         <h1 className="text-3xl font-black text-zinc-900 dark:text-white tracking-tight">
-          Star Battle <span className="text-amber-500">Solver</span>
+          Star Battle &amp; Two Not Touch <span className="text-amber-500">Solver</span>
         </h1>
         <p className="text-xs sm:text-sm text-zinc-600 dark:text-zinc-400 mt-1 max-w-md">
-          Draw your puzzle regions below and click <strong>Solve</strong> to instantly compute the valid star placements.
+          Draw your 8&times;8 or 10&times;10 puzzle regions below and click <strong>Solve</strong> to compute the exact valid solution or verify uniqueness.
         </p>
       </div>
 
@@ -215,6 +216,45 @@ export default function SolverPage() {
           </div>
         )}
       </div>
+
+      {/* Solver Guide & Internal Links */}
+      <section className="w-full mt-12 pt-8 border-t border-zinc-200 dark:border-zinc-800 space-y-6 text-zinc-700 dark:text-zinc-300">
+        <div className="space-y-2">
+          <h2 className="text-xl font-black text-zinc-900 dark:text-white">
+            How to Check Any Two Not Touch or Star Battle Solution
+          </h2>
+          <p className="text-xs sm:text-sm leading-relaxed text-zinc-600 dark:text-zinc-400">
+            Select <strong>8&times;8 (1★)</strong> or <strong>10&times;10 (2★)</strong>, pick each numbered region color from the palette, and click cells to match your newspaper, book, or KrazyDad / Puzzle Baron grid. When finished, press <strong>Solve Star Battle</strong> — the engine runs locally in your browser in milliseconds and tells you whether the board has a unique solution, multiple solutions, or no valid star placement.
+          </p>
+        </div>
+
+        <div className="flex flex-wrap items-center justify-center gap-3 pt-2">
+          <Link
+            href="/two-not-touch"
+            className="px-4 py-2 rounded-xl text-xs font-bold bg-amber-500 text-white hover:bg-amber-600 transition-colors"
+          >
+            Play Two Not Touch Online →
+          </Link>
+          <Link
+            href="/daily/archive"
+            className="px-4 py-2 rounded-xl text-xs font-bold bg-zinc-100 dark:bg-zinc-800 text-zinc-800 dark:text-zinc-200 hover:bg-zinc-200 dark:hover:bg-zinc-700 transition-colors"
+          >
+            Daily Puzzle Archive
+          </Link>
+          <Link
+            href="/10x10"
+            className="px-4 py-2 rounded-xl text-xs font-bold bg-zinc-100 dark:bg-zinc-800 text-zinc-800 dark:text-zinc-200 hover:bg-zinc-200 dark:hover:bg-zinc-700 transition-colors"
+          >
+            10&times;10 Classic (2★)
+          </Link>
+          <Link
+            href="/8x8"
+            className="px-4 py-2 rounded-xl text-xs font-bold bg-zinc-100 dark:bg-zinc-800 text-zinc-800 dark:text-zinc-200 hover:bg-zinc-200 dark:hover:bg-zinc-700 transition-colors"
+          >
+            8&times;8 Beginner (1★)
+          </Link>
+        </div>
+      </section>
     </div>
   );
 }

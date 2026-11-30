@@ -5,16 +5,25 @@ import HouseAdBanner from '@/components/HouseAdBanner';
 import puzzleData from '@/data/puzzles.json';
 
 export const metadata: Metadata = {
-  title: 'Two Not Touch - Play Free Online Logic Puzzles | Star Battle',
+  title: 'Two Not Touch (Two No Touch) — Play Free Online | Star Battle',
   description:
-    'Play Two Not Touch online free - the Star Battle logic puzzle where no two stars may touch. Daily 10x10 & 8x8 grids. No app, no download, no signup.',
+    'Play Two Not Touch (Two No Touch) free online right in your browser. Unlimited 10x10 & 8x8 puzzles, daily challenges, and instant solver. No app or download.',
+  keywords: [
+    'two not touch',
+    'two no touch',
+    'two not touch online',
+    'two not touch online free',
+    'two not touch puzzle',
+    '2 not touch',
+    'star battle online',
+  ],
   alternates: {
     canonical: 'https://starbattleonline.com/two-not-touch',
   },
   openGraph: {
-    title: 'Two Not Touch - Play Free Online Logic Puzzles | Star Battle',
+    title: 'Two Not Touch (Two No Touch) — Play Free Online | Star Battle',
     description:
-      'Play Two Not Touch online free - the Star Battle logic puzzle where no two stars may touch. Daily 10x10 & 8x8 grids. No app, no download, no signup.',
+      'Play Two Not Touch (Two No Touch) free online right in your browser. Unlimited 10x10 & 8x8 puzzles, daily challenges, and instant solver. No app or download.',
     url: 'https://starbattleonline.com/two-not-touch',
     siteName: 'Star Battle Online',
     images: [
@@ -29,9 +38,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Two Not Touch - Play Free Online Logic Puzzles | Star Battle',
+    title: 'Two Not Touch (Two No Touch) — Play Free Online | Star Battle',
     description:
-      'Play Two Not Touch online free - the Star Battle logic puzzle where no two stars may touch. Daily 10x10 & 8x8 grids. No app, no download, no signup.',
+      'Play Two Not Touch (Two No Touch) free online right in your browser. Unlimited 10x10 & 8x8 puzzles, daily challenges, and instant solver. No app or download.',
     images: ['/og-image.png'],
   },
 };
@@ -192,7 +201,7 @@ export default function TwoNotTouchPage() {
 
       {/* Embedded Playable 10x10 Two Not Touch Puzzle Board */}
       {samplePuzzle && (
-        <div className="w-full flex flex-col items-center mb-12">
+        <div className="w-full flex flex-col items-center mb-10">
           <StarBattleBoard
             key="two-not-touch-demo"
             size={samplePuzzle.size}
@@ -201,6 +210,38 @@ export default function TwoNotTouchPage() {
             solution={samplePuzzle.solution}
             puzzleId="two-not-touch-demo"
           />
+
+          {/* Keep Playing Bar — guides finishers into Daily Archive, 10x10, 8x8 & Solver */}
+          <div className="w-full max-w-xl mt-6 p-3.5 sm:p-4 rounded-2xl bg-zinc-50 dark:bg-zinc-900/70 border border-zinc-200 dark:border-zinc-800 flex flex-col sm:flex-row items-center justify-between gap-3">
+            <div className="text-center sm:text-left">
+              <p className="text-xs sm:text-sm font-bold text-zinc-900 dark:text-white">
+                Finished this board or want a fresh grid?
+              </p>
+              <p className="text-[11px] sm:text-xs text-zinc-500 dark:text-zinc-400">
+                Jump into today&apos;s daily puzzle, archive sets, or check any grid in our solver.
+              </p>
+            </div>
+            <div className="flex flex-wrap items-center justify-center gap-2 shrink-0">
+              <Link
+                href="/daily/archive"
+                className="px-3.5 py-2 rounded-xl text-xs font-bold bg-amber-500 text-white hover:bg-amber-600 transition-colors shadow-xs"
+              >
+                Daily Archive →
+              </Link>
+              <Link
+                href="/10x10"
+                className="px-3 py-2 rounded-xl text-xs font-bold bg-zinc-200/80 dark:bg-zinc-800 text-zinc-800 dark:text-zinc-200 hover:bg-zinc-300/70 dark:hover:bg-zinc-700 transition-colors"
+              >
+                More 10&times;10
+              </Link>
+              <Link
+                href="/solver"
+                className="px-3 py-2 rounded-xl text-xs font-bold bg-zinc-200/80 dark:bg-zinc-800 text-zinc-800 dark:text-zinc-200 hover:bg-zinc-300/70 dark:hover:bg-zinc-700 transition-colors"
+              >
+                Solver
+              </Link>
+            </div>
+          </div>
         </div>
       )}
 
@@ -342,7 +383,7 @@ export default function TwoNotTouchPage() {
             </table>
           </div>
           <p className="text-sm text-zinc-600 dark:text-zinc-400 leading-relaxed">
-            That comparison is deliberately short — the full technique library (pigeonhole counting, 1-cell barriers, corner traps) lives on our{' '}
+            If you usually play <strong>KrazyDad Two Not Touch</strong> PDFs, <strong>Puzzle Baron Star Battle</strong>, or minimalist daily logic games like <strong>Meowdoku</strong>, this browser edition gives you the same pure deduction with instant auto-crosses, undo/redo, and zero downloads. The full technique library (pigeonhole counting, 1-cell barriers, corner traps) lives on our{' '}
             <Link href="/how-to-play" className="text-amber-600 dark:text-amber-400 font-bold underline underline-offset-2 hover:text-amber-500">
               Rules & Strategies
             </Link>{' '}
