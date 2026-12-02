@@ -75,6 +75,7 @@ export default function TwoNotTouchPage() {
         alternateName: [
           'Star Battle Online',
           'Two No Touch',
+          'Two No Touch Puzzle',
           'Two Not Touch Online Free',
           'Two No Touch Logic Puzzle',
         ],

@@ -57,14 +57,20 @@ export default function WinModal({
     return s === 0 ? `${m} min` : `${m} min ${s}s`;
   };
 
-  // Performance Star Rating (1-3 stars)
+  // Performance Star Rating (1-3 stars) & Medal Tier (inspired by Enclose the Horse daily comparison)
   const rating = timeSeconds < 180 ? 3 : timeSeconds < 420 ? 2 : 1;
+  const medal =
+    rating === 3
+      ? { icon: '🥇', label: 'Gold Tier (< 3 min)' }
+      : rating === 2
+      ? { icon: '🥈', label: 'Silver Tier (< 7 min)' }
+      : { icon: '🥉', label: 'Bronze Tier' };
 
   const handleShare = () => {
     const starsEmoji = '⭐'.repeat(rating);
     const text = [
-      `⭐ Star Battle Daily ${puzzleDate || ''}`,
-      `Rating: ${starsEmoji} (${formatTime(timeSeconds)})`,
+      `${medal.icon} Star Battle Daily ${puzzleDate || ''}`,
+      `Medal: ${medal.label} ${starsEmoji} (${formatTime(timeSeconds)})`,
       `Grid: ${size}x${size} • ${stars}-Star Mode`,
       `🔥 Current Streak: ${streak} Day${streak > 1 ? 's' : ''}`,
       `Play free at: https://starbattleonline.com`,
@@ -90,14 +96,17 @@ export default function WinModal({
       </div>
 
       <div className="relative bg-white dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-800 rounded-3xl p-6 sm:p-8 max-w-sm w-full text-center shadow-2xl scale-100 animate-in zoom-in-95 duration-200">
-        {/* Trophy / Ribbon Badge */}
+        {/* Trophy / Medal Badge */}
         <div className="w-16 h-16 mx-auto mb-3 bg-amber-100 dark:bg-amber-950/60 border border-amber-300 dark:border-amber-800/80 rounded-2xl flex items-center justify-center text-3xl shadow-lg shadow-amber-500/10 text-amber-500">
-          🏆
+          {medal.icon}
         </div>
 
         <h2 className="text-2xl font-black text-zinc-900 dark:text-white mb-1">
           Puzzle Solved!
         </h2>
+        <div className="inline-block mb-2 px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-amber-100/80 dark:bg-amber-900/40 text-amber-800 dark:text-amber-300">
+          {medal.label}
+        </div>
 
         {/* Rating Stars */}
         <div className="flex items-center justify-center gap-1 text-xl text-amber-400 mb-2">
