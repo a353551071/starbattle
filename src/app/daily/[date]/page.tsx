@@ -117,13 +117,37 @@ export default async function DailyDatePage({ params }: PageProps) {
         puzzleId={puzzle.date}
       />
 
-      {/* SEO Archive Link Block */}
-      <div className="mt-12 text-center text-xs text-zinc-400">
-        Looking for other dates? Browse the{' '}
-        <Link href="/daily/archive" className="text-amber-500 underline hover:text-amber-600 font-semibold">
-          Complete Daily Star Battle Archive
-        </Link>.
-      </div>
+      {/* Puzzle Guide & Rules Summary (prevents thin content on daily archive pages) */}
+      <section className="w-full max-w-xl mt-10 rounded-xl border border-zinc-200 dark:border-zinc-800 bg-zinc-50/70 dark:bg-zinc-900/50 p-5 text-sm text-zinc-600 dark:text-zinc-300 space-y-3">
+        <h2 className="text-base font-bold text-zinc-900 dark:text-white">
+          How to Solve Star Battle ({date})
+        </h2>
+        <p className="leading-relaxed">
+          This daily challenge uses a <strong>{puzzle.size}×{puzzle.size}</strong> grid divided into{' '}
+          <strong>{puzzle.size}</strong> irregular regions. Place exactly{' '}
+          <strong>{puzzle.stars} stars</strong> in every row, every column, and every outlined region.
+          Stars may never touch each other—not horizontally, vertically, or diagonally.
+        </p>
+        <p className="leading-relaxed">
+          Start with the smallest regions and pairs of adjacent rows or columns that must contain{' '}
+          {puzzle.stars * 2} stars, then mark impossible cells with crosses (X) to narrow down forced placements.
+          Every daily puzzle is mathematically verified to have a single unique solution.
+        </p>
+        <div className="flex flex-wrap gap-3 pt-1 text-xs font-semibold">
+          <Link href="/how-to-play" className="text-amber-600 dark:text-amber-400 hover:underline">
+            Full Rules →
+          </Link>
+          <Link href="/tips" className="text-amber-600 dark:text-amber-400 hover:underline">
+            Solving Strategies →
+          </Link>
+          <Link href="/solver" className="text-amber-600 dark:text-amber-400 hover:underline">
+            Interactive Solver →
+          </Link>
+          <Link href="/daily/archive" className="text-amber-600 dark:text-amber-400 hover:underline">
+            Daily Archive →
+          </Link>
+        </div>
+      </section>
     </div>
   );
 }
