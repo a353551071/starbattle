@@ -7,7 +7,7 @@ import puzzleData from '@/data/puzzles.json';
 export const metadata: Metadata = {
   title: 'Stars Logic Game Online - Play Free Grid Puzzles | Star Battle',
   description:
-    'Play the original Stars logic game free online. Place stars into grid regions with zero touching. Daily 8x8 & 10x10 puzzles, interactive solver, rules & tips.',
+    'Play the original Stars logic game (star grid game) free online. Place stars into grid regions with zero touching. Daily 8x8 & 10x10 puzzles, interactive solver, rules & tips.',
   alternates: {
     canonical: 'https://starbattleonline.com/stars-logic-game',
   },
@@ -231,7 +231,7 @@ export default function StarsLogicGamePage() {
             How the Stars Logic Game Works
           </h2>
           <p className="text-sm sm:text-base leading-relaxed">
-            The <strong>Stars Logic Game</strong> is one of the most elegant grid deduction challenges in recreational mathematics. Unlike number puzzles such as Sudoku or Kakuro, there is no arithmetic, summing, or mental math required. Every cell on the board has only two possible states: it either contains a <strong>Star (★)</strong> or an <strong>Elimination Cross (✕)</strong>.
+            The <strong>Stars Logic Game</strong> (also searched as the <strong>star grid game</strong>) is one of the most elegant grid deduction challenges in recreational mathematics. Unlike number puzzles such as Sudoku or Kakuro, there is no arithmetic, summing, or mental math required. Every cell on the board has only two possible states: it either contains a <strong>Star (★)</strong> or an <strong>Elimination Cross (✕)</strong>.
           </p>
           <p className="text-sm sm:text-base leading-relaxed">
             The board is partitioned into distinct boldly outlined geometric regions. Your objective is to place the specified quota of stars into each row, column, and outlined shape while obeying the universal non-touching rule.
