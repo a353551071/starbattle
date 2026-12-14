@@ -140,6 +140,18 @@ export default function Footer() {
             <p className="text-xs leading-relaxed text-zinc-500 dark:text-zinc-400 mb-3">
               Star Battle (Two Not Touch) is a logic grid puzzle originally invented by Hans Eendebak in 2003. 100% free to play, zero registration required.
             </p>
+            <p className="text-xs leading-relaxed text-zinc-500 dark:text-zinc-400 mb-3">
+              Explore our creative AI tool:{' '}
+              <a
+                href="https://createrapvideo.com"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="font-medium text-zinc-700 dark:text-zinc-300 hover:text-amber-500 underline underline-offset-2 transition-colors"
+              >
+                CreateRapVideo
+              </a>{' '}
+              — turn 1–2 photos into an AI rap music video.
+            </p>
             <div className="text-[11px] text-zinc-400">
               © {new Date().getFullYear()} StarBattleOnline.com. All rights reserved. · <a href="https://pikkai.com/" target="_blank" rel="nofollow noopener noreferrer" className="hover:text-zinc-500 transition-colors">Featured on Pikkai</a>
             </div>
