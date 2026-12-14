@@ -59,7 +59,7 @@ const FAQS: FAQItem[] = [
   {
     question: "How do I get today's Queens game solution or answers?",
     answer:
-      "If you are stuck on today's Queens puzzle, you can use our free interactive Queens Solver (/solver). Simply select your grid size, enter the region layout, and click Solve to see the computer-verified solution step-by-step without guessing.",
+      "If you are stuck on today's Queens puzzle, you can use our free interactive Queens Solver (/queens-solver). Simply select your grid size (7x7 to 10x10), paint the colored region layout, and click Solve to see the computer-verified solution without guessing.",
   },
   {
     question: 'Do Queens puzzles require guessing (bifurcation)?',

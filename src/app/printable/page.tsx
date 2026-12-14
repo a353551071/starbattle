@@ -15,6 +15,7 @@ export const metadata: Metadata = {
     'printable star battle with answers',
     'logic puzzle worksheets',
     'two not touch puzzle pdf',
+    'two not touch puzzle printable sheet',
     'printable brain teasers',
     'classroom logic worksheets',
   ],
@@ -141,7 +142,7 @@ export default function PrintablePage() {
           Printable Star Battle Puzzles (PDF)
         </h1>
         <p className="text-sm sm:text-base text-zinc-600 dark:text-zinc-400 max-w-2xl mx-auto">
-          High-contrast, zero-ink-waste physical worksheets with verified unique solutions. Perfect for classrooms, flights, senior mental fitness, and screen-free evenings.
+          High-contrast, zero-ink-waste Star Battle and Two Not Touch puzzle printable sheets with verified unique solutions. Perfect for classrooms, flights, senior mental fitness, and screen-free evenings.
         </p>
       </div>
 

@@ -87,7 +87,12 @@ export default function Footer() {
               </li>
               <li>
                 <Link href="/queens" className="hover:text-amber-500 transition-colors">
-                  Queens Rules & Solver
+                  Queens Logic Game
+                </Link>
+              </li>
+              <li>
+                <Link href="/queens-solver" className="hover:text-amber-500 transition-colors">
+                  Queens Puzzle Solver
                 </Link>
               </li>
               <li>
